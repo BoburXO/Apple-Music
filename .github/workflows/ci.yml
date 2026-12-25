@@ -1,4 +1,4 @@
-```yaml
+
 name: Apple Music CI/CD
 
 on:
@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - master
+
   pull_request:
     branches:
       - main
@@ -40,4 +41,3 @@ jobs:
           name: apple-music-build
           path: dist/
           retention-days: 7
-```
